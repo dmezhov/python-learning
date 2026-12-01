@@ -28,7 +28,7 @@ failed = 2
 skipped = 1
 total = passed + failed + skipped
 print("Passed:  " + str(passed))
-print("Faled:  " + str(failed))
+print("Failed:  " + str(failed))
 print("Skipped: " + str(skipped))
 print("Total:   " + str(total))
 print("==============================")
