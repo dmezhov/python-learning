@@ -1,0 +1,1 @@
+print("Дима\nИнженер тестирования\nQA Automation")
